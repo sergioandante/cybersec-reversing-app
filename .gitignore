@@ -1,0 +1,4 @@
+build/
+bin/app_*
+logs/*.log
+data/reporte.txt
