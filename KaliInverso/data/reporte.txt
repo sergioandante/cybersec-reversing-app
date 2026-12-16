@@ -1,0 +1,10 @@
+REPORTE DE TARIFA
+usuario=admin
+peso_g=12
+distancia_km=12
+categoria=EXPRESS
+base_peso_c=500
+costo_dist_c=120
+recargo_c=155
+descuento_c=0
+total_c=775
