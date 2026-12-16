@@ -1,0 +1,155 @@
+/lib64/ld-linux-x86-64.so.2
+mfUa
+libc.so.6
+fflush
+__printf_chk
+fopen
+strncpy
+__stack_chk_fail
+stdin
+strftime
+fgets
+strcspn
+__fprintf_chk
+stdout
+fclose
+strtoul
+stderr
+fread
+localtime
+__cxa_finalize
+strcmp
+__libc_start_main
+ferror
+GLIBC_2.3.4
+GLIBC_2.4
+GLIBC_2.2.5
+_ITM_deregisterTMCloneTable
+__gmon_start__
+_ITM_registerTMCloneTable
+u+UH
+gfffffffH
+AVAUATUSH
+D$81
+AUATI
+D$8dH3
+@[]A\A]A^
+AUATUSH
+[]A\A]
+D$81
+H9\$
+L$8dH3
+AWAVAUATUSH
+|$`L
+D$$H
+D$(H
+D$,H
+t$0H
+t$XL
+L$XL
+D$PH
+L$HH
+T$@H
+L$0H
+T$$H
+t$`H
+[]A\A]A^A_
+AUATUSH
+[]A\A]
+ATUSH
+[]A\
+[]A\A]A^A_
+estado desconocido
+usuario incorrecto
+clave incorrecta
+cuenta bloqueada
+peso fuera de rango
+distancia fuera de rango
+categoria invalida
+no se pudo abrir el archivo
+error de lectura
+error de escritura
+argumento invalido
+%Y-%m-%d %H:%M:%S
+[%s] [%s] [%s] code=%d %s
+INFO
+WARN
+ERROR
+Cyber2026!
+admin
+logs/bitacora.log
+inicio
+main
+Usuario: 
+Clave: 
+[OK] Acceso concedido.
+login correcto
+auth
+[ERROR] %s (intento %d/%d)
+login fallido
+[BLOQUEADO] %s
+Peso (g): 
+[ERROR] entrada invalida
+Distancia (km): 
+[ERROR] %s
+calculo rechazado
+tarifas
+calculo correcto
+data/reporte.txt
+guardar reporte
+storage
+[OK] Reporte guardado en %s
+reporte guardado
+leer reporte
+reporte leido
+[ERROR] opcion no valida
+[WARN] bitacora no disponible
+1) Calcular tarifa  2) Guardar reporte  3) Leer reporte  0) Salir
+Categoria (0=estandar, 1=express): 
+  Base por peso : %lld c
+  Costo distancia: %lld c
+  Recargo       : %lld c
+  Descuento     : %lld c
+  TOTAL         : %lld c
+[ERROR] no hay calculo previo
+EXPRESS
+ESTANDAR
+REPORTE DE TARIFA
+usuario=%s
+peso_g=%u
+distancia_km=%u
+categoria=%s
+base_peso_c=%lld
+costo_dist_c=%lld
+recargo_c=%lld
+descuento_c=%lld
+total_c=%lld
+:*3$"
+GCC: (Ubuntu 9.3.0-10ubuntu2) 9.3.0
+.shstrtab
+.interp
+.note.gnu.property
+.note.gnu.build-id
+.note.ABI-tag
+.gnu.hash
+.dynsym
+.dynstr
+.gnu.version
+.gnu.version_r
+.rela.dyn
+.rela.plt
+.init
+.plt.got
+.plt.sec
+.text
+.fini
+.rodata
+.eh_frame_hdr
+.eh_frame
+.init_array
+.fini_array
+.data.rel.ro
+.dynamic
+.data
+.bss
+.comment

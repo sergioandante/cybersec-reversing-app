@@ -1,0 +1,2 @@
+89fcde64062d4d9c343ec282befc76249f40698035670de83b44c1f189ccd1c9  bin/app_debug
+def3c30a8cbcb2cf924f4ffa7c3579b925d5c52836646208aecb428ec6ccf3cc  bin/app_release

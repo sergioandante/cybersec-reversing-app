@@ -1,0 +1,393 @@
+/lib64/ld-linux-x86-64.so.2
+mfUa
+libc.so.6
+fflush
+fopen
+strncpy
+puts
+__stack_chk_fail
+stdin
+strftime
+fgets
+memset
+strcspn
+stdout
+fclose
+strtoul
+stderr
+fwrite
+fread
+localtime
+fprintf
+__cxa_finalize
+strcmp
+__libc_start_main
+ferror
+snprintf
+GLIBC_2.4
+GLIBC_2.2.5
+_ITM_deregisterTMCloneTable
+__gmon_start__
+_ITM_registerTMCloneTable
+u+UH
+gfffffffH
+dH34%(
+ASARAQAPVI
+[]A\A]A^A_
+argumento invalido
+usuario incorrecto
+clave incorrecta
+cuenta bloqueada
+peso fuera de rango
+distancia fuera de rango
+categoria invalida
+no se pudo abrir el archivo
+error de lectura
+error de escritura
+estado desconocido
+%Y-%m-%d %H:%M:%S
+[%s] [%s] [%s] code=%d %s
+INFO
+WARN
+ERROR
+admin
+Cyber2026!
+  Base por peso : %lld c
+  Costo distancia: %lld c
+  Recargo       : %lld c
+  Descuento     : %lld c
+  TOTAL         : %lld c
+Usuario: 
+Clave: 
+[OK] Acceso concedido.
+login correcto
+auth
+[ERROR] %s (intento %d/%d)
+login fallido
+[BLOQUEADO] %s
+cuenta bloqueada
+logs/bitacora.log
+[WARN] bitacora no disponible
+inicio
+main
+1) Calcular tarifa  2) Guardar reporte  3) Leer reporte  0) Salir
+Peso (g): 
+[ERROR] entrada invalida
+Distancia (km): 
+Categoria (0=estandar, 1=express): 
+[ERROR] %s
+calculo rechazado
+tarifas
+calculo correcto
+[ERROR] no hay calculo previo
+data/reporte.txt
+guardar reporte
+storage
+[OK] Reporte guardado en %s
+reporte guardado
+leer reporte
+reporte leido
+[ERROR] opcion no valida
+EXPRESS
+ESTANDAR
+REPORTE DE TARIFA
+usuario=%s
+peso_g=%u
+distancia_km=%u
+categoria=%s
+base_peso_c=%lld
+costo_dist_c=%lld
+recargo_c=%lld
+descuento_c=%lld
+total_c=%lld
+:*3$"
+GCC: (Ubuntu 9.3.0-10ubuntu2) 9.3.0
+/usr/include/x86_64-linux-gnu/bits
+include
+tarifas.c
+types.h
+stdint-intn.h
+stdint-uintn.h
+common.h
+tarifas.h
+/usr/lib/gcc/x86_64-linux-gnu/9/include
+/usr/include/x86_64-linux-gnu/bits
+/usr/include/x86_64-linux-gnu/bits/types
+/usr/include
+include
+logger.c
+stddef.h
+types.h
+struct_FILE.h
+FILE.h
+stdio.h
+time_t.h
+struct_tm.h
+time.h
+common.h
+logger.h
+include
+auth.c
+auth.h
+common.h
+/usr/lib/gcc/x86_64-linux-gnu/9/include
+/usr/include/x86_64-linux-gnu/bits
+/usr/include/x86_64-linux-gnu/bits/types
+/usr/include
+include
+main.c
+stddef.h
+types.h
+struct_FILE.h
+FILE.h
+stdio.h
+common.h
+auth.h
+stdint-intn.h
+stdint-uintn.h
+tarifas.h
+logger.h
+/usr/lib/gcc/x86_64-linux-gnu/9/include
+/usr/include/x86_64-linux-gnu/bits
+/usr/include/x86_64-linux-gnu/bits/types
+/usr/include
+include
+storage.c
+stddef.h
+types.h
+struct_FILE.h
+FILE.h
+stdio.h
+common.h
+stdint-intn.h
+stdint-uintn.h
+tarifas.h
+CAT_EXPRESS
+short int
+total_c
+GNU C11 9.3.0 -mtune=generic -march=x86-64 -g -O0 -std=c11 -fasynchronous-unwind-tables -fstack-protector-strong -fstack-clash-protection -fcf-protection
+__uint32_t
+recargo_c
+tarifas_calcular
+distancia_km
+ST_ERR_AUTH_USER
+costo_dist_c
+ST_ERR_IO_READ
+ST_OK
+long long int
+categoria
+__int64_t
+tarifa_in_t
+CAT_ESTANDAR
+ST_ERR_PESO
+long double
+unsigned char
+descuento_c
+ST_ERR_CATEGORIA
+short unsigned int
+tarifa_out_t
+ST_ERR_ARG
+ST_ERR_IO_WRITE
+peso_g
+long unsigned int
+ST_ERR_AUTH_PASS
+ST_ERR_AUTH_LOCK
+/mnt/f/cybersec-reversing-app-main/cybersec-reversing-app-main
+categoria_t
+base_peso_c
+neto
+ST_ERR_DIST
+src/tarifas.c
+ST_ERR_IO_OPEN
+status_t
+_IO_buf_end
+_old_offset
+src/logger.c
+_IO_save_end
+size_t
+__tzname
+modulo
+_IO_write_ptr
+_flags
+_IO_buf_base
+_markers
+_IO_read_end
+__tm_zone
+_freeres_buf
+nombres
+tm_hour
+stderr
+g_log
+__timezone
+_lock
+__daylight
+_cur_column
+__tm_gmtoff
+_IO_FILE
+tm_wday
+LOG_INFO
+status_str
+_IO_marker
+_shortbuf
+tm_mday
+code
+_IO_write_base
+_unused2
+_IO_read_ptr
+tm_year
+_freeres_list
+__pad5
+logger_init
+logger_close
+tm_min
+_IO_codecvt
+LOG_WARN
+tm_isdst
+LOG_ERROR
+tm_yday
+_IO_write_end
+__off64_t
+__off_t
+_chain
+__time_t
+_IO_wide_data
+logger_log
+_IO_backup_base
+stdin
+path
+_flags2
+_mode
+_IO_read_base
+_vtable_offset
+_IO_save_base
+tm_sec
+_fileno
+log_level_t
+tm_mon
+stdout
+_IO_lock_t
+auth_login
+auth_ctx_t
+usuario
+intentos
+autenticado
+clave
+CLAVE_VALIDA
+auth_init
+USUARIO_VALIDO
+src/auth.c
+src/main.c
+salida
+prompt
+fase_login
+tiene_calculo
+leer_uint
+leer_linea
+imprimir_tarifa
+storage_leer_reporte
+storage_guardar_reporte
+src/storage.c
+crtstuff.c
+deregister_tm_clones
+__do_global_dtors_aux
+completed.8059
+__do_global_dtors_aux_fini_array_entry
+frame_dummy
+__frame_dummy_init_array_entry
+tarifas.c
+logger.c
+g_log
+nombres.2105
+auth.c
+USUARIO_VALIDO
+CLAVE_VALIDA
+main.c
+leer_linea
+leer_uint
+imprimir_tarifa
+fase_login
+storage.c
+__FRAME_END__
+__init_array_end
+_DYNAMIC
+__init_array_start
+__GNU_EH_FRAME_HDR
+_GLOBAL_OFFSET_TABLE_
+__libc_csu_fini
+localtime@@GLIBC_2.2.5
+strncpy@@GLIBC_2.2.5
+_ITM_deregisterTMCloneTable
+stdout@@GLIBC_2.2.5
+puts@@GLIBC_2.2.5
+ferror@@GLIBC_2.2.5
+fread@@GLIBC_2.2.5
+stdin@@GLIBC_2.2.5
+auth_init
+_edata
+fclose@@GLIBC_2.2.5
+__stack_chk_fail@@GLIBC_2.4
+storage_leer_reporte
+snprintf@@GLIBC_2.2.5
+storage_guardar_reporte
+memset@@GLIBC_2.2.5
+auth_login
+strcspn@@GLIBC_2.2.5
+__libc_start_main@@GLIBC_2.2.5
+fgets@@GLIBC_2.2.5
+__data_start
+strcmp@@GLIBC_2.2.5
+logger_init
+fprintf@@GLIBC_2.2.5
+__gmon_start__
+__dso_handle
+_IO_stdin_used
+status_str
+__libc_csu_init
+fflush@@GLIBC_2.2.5
+__bss_start
+logger_close
+main
+strftime@@GLIBC_2.2.5
+tarifas_calcular
+fopen@@GLIBC_2.2.5
+strtoul@@GLIBC_2.2.5
+fwrite@@GLIBC_2.2.5
+__TMC_END__
+_ITM_registerTMCloneTable
+logger_log
+__cxa_finalize@@GLIBC_2.2.5
+stderr@@GLIBC_2.2.5
+.symtab
+.strtab
+.shstrtab
+.interp
+.note.gnu.property
+.note.gnu.build-id
+.note.ABI-tag
+.gnu.hash
+.dynsym
+.dynstr
+.gnu.version
+.gnu.version_r
+.rela.dyn
+.rela.plt
+.init
+.plt.got
+.plt.sec
+.text
+.fini
+.rodata
+.eh_frame_hdr
+.eh_frame
+.init_array
+.fini_array
+.data.rel.ro
+.dynamic
+.data
+.bss
+.comment
+.debug_aranges
+.debug_info
+.debug_abbrev
+.debug_line
+.debug_str
